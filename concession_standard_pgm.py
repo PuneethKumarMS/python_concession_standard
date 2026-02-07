@@ -22,7 +22,7 @@ while True:
     if food == 'q':
         break
     elif menu.get(food) is not None:
-        cart.append(food)
+        cart.append(food) # To add the food to cart
 
 print("------ YOUR ORDER ------")
 for food in cart:
